@@ -1,1 +1,1 @@
-Agent based HAT architecture
+Home Agent Team
